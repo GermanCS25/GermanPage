@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Germán Leonel Robladillo Pacheco | Ingeniería Informática - PUCP</title>
+  <meta name="description" content="Landing page y portafolio interactivo de Germán Leonel Robladillo Pacheco, estudiante de Ingeniería Informática en la PUCP. Diseño moderno inspirado en bloques isométricos 3D.">
+  <meta name="keywords" content="Germán Robladillo, PUCP, Ingeniería Informática, grab25, Portfolio, Web Development, Isometric 3D">
+  <meta name="author" content="Germán Leonel Robladillo Pacheco">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Germán Leonel Robladillo Pacheco | Ingeniería Informática - PUCP">
+  <meta property="og:description" content="Construyendo experiencias digitales con un estilo inspirado en bloques isométricos 3D.">
+  <meta property="og:type" content="website">
+
+  <!-- Favicon SVG 3D Isometric Cube -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><polygon points='50,15 85,35 50,55 15,35' fill='%23F5B92E'/><polygon points='15,35 50,55 50,90 15,70' fill='%231E5FC4'/><polygon points='50,55 85,35 85,70 50,90' fill='%23E23B2E'/></svg>">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Ambient Grid Background -->
+  <div class="bg-grid-pattern"></div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar container">
+    <nav class="nav-inner" aria-label="Navegación principal">
+      <a href="#hero" class="brand" id="nav-brand">
+        <div class="brand-avatar">🔷</div>
+        <span>Germán Robladillo</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#perfil" class="nav-link">Perfil</a></li>
+        <li><a href="#lab" class="nav-link">Lab 3D</a></li>
+        <li><a href="#habilidades" class="nav-link">Habilidades</a></li>
+        <li><a href="#contacto" class="nav-link">Contacto</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="btn-icon" aria-label="Cambiar Tema Claro / Oscuro" title="Modo Claro / Oscuro">
+          <span id="theme-icon">🌙</span>
+        </button>
+        <a href="https://instagram.com/grab25" target="_blank" rel="noopener noreferrer" class="btn-primary" id="nav-ig-btn">
+          <span>@grab25</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- HERO SECTION -->
+    <section class="hero-section" id="hero">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge-container">
+            <div class="hero-badge">
+              <span class="pulse-dot"></span>
+              <span>INGENIERÍA • INFORMÁTICA • PUCP</span>
+            </div>
+          </div>
+
+          <h1 class="hero-title" id="main-heading">
+            <div class="hero-block-row">
+              <span class="hero-block-tag bg-blue">GERMÁN</span>
+              <span class="hero-block-tag bg-red">LEONEL</span>
+            </div>
+            <div class="hero-block-row">
+              <span class="hero-block-tag bg-orange">ROBLADILLO</span>
+              <span class="hero-block-tag bg-yellow">PACHECO</span>
+            </div>
+          </h1>
+
+          <p class="hero-subtitle">
+            Construyendo experiencias digitales y soluciones tecnológicas con un estilo inspirado en <strong>bloques isométricos 3D</strong>, código limpio e innovación continua.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#perfil" class="btn-primary">
+              <span>Explorar Perfil</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 13l5 5 5-5M7 6l5 5 5-5"/></svg>
+            </a>
+            <a href="#lab" class="btn-secondary">
+              <span>🎮 Lab 3D Sandbox</span>
+            </a>
+            <a href="https://instagram.com/grab25" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+              <span>📸 Instagram @grab25</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- 3D ISOMETRIC STAGE HERO ACCENT -->
+        <div class="hero-iso-display">
+          <div class="iso-stage">
+            <div class="iso-stage-header">
+              <div class="stage-dots">
+                <span class="stage-dot bg-red"></span>
+                <span class="stage-dot bg-yellow"></span>
+                <span class="stage-dot" style="background:#10B981"></span>
+              </div>
+              <span class="stage-title">iso-matrix-core.v1</span>
+            </div>
+
+            <div class="stage-canvas-container">
+              <div class="iso-3d-scene" id="hero-iso-scene">
+                <!-- Voxel 1: Blue -->
+                <div class="iso-voxel voxel-1" title="Voxel Blue">
+                  <div class="voxel-face face-top bg-blue"></div>
+                  <div class="voxel-face face-front bg-blue"></div>
+                  <div class="voxel-face face-right bg-blue"></div>
+                </div>
+                <!-- Voxel 2: Red -->
+                <div class="iso-voxel voxel-2" title="Voxel Red">
+                  <div class="voxel-face face-top bg-red"></div>
+                  <div class="voxel-face face-front bg-red"></div>
+                  <div class="voxel-face face-right bg-red"></div>
+                </div>
+                <!-- Voxel 3: Orange -->
+                <div class="iso-voxel voxel-3" title="Voxel Orange">
+                  <div class="voxel-face face-top bg-orange"></div>
+                  <div class="voxel-face face-front bg-orange"></div>
+                  <div class="voxel-face face-right bg-orange"></div>
+                </div>
+                <!-- Voxel 4: Yellow -->
+                <div class="iso-voxel voxel-4" title="Voxel Yellow">
+                  <div class="voxel-face face-top bg-yellow"></div>
+                  <div class="voxel-face face-front bg-yellow"></div>
+                  <div class="voxel-face face-right bg-yellow"></div>
+                </div>
+                <!-- Voxel 5: Floating Green Top -->
+                <div class="iso-voxel voxel-5" title="Voxel Center">
+                  <div class="voxel-face face-top" style="background:#10B981"></div>
+                  <div class="voxel-face face-front" style="background:#10B981"></div>
+                  <div class="voxel-face face-right" style="background:#10B981"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="iso-stage-footer">
+              <div class="iso-hint">
+                <span>✦</span>
+                <span>Pasa el cursor o haz clic en los bloques</span>
+              </div>
+              <span>3D ISOMETRIC</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION: PERFIL & EXPERIENCIAS -->
+    <section class="section" id="perfil">
+      <div class="section-header">
+        <span class="section-tag">Trayectoria & Pasiones</span>
+        <h2 class="section-title">Perfil Integral</h2>
+        <p class="section-desc">Combinando el rigor de la ingeniería con creatividad artística y deportiva.</p>
+      </div>
+
+      <div class="bento-grid">
+        <!-- Card 1: Educación PUCP -->
+        <article class="bento-card card-span-7" id="card-educacion">
+          <div class="card-header-bar">
+            <div class="card-icon-badge bg-blue" style="color:#fff">🎓</div>
+            <span class="card-badge-pill">Alma Máter</span>
+          </div>
+          <h3 class="card-title">Educación Universitaria</h3>
+          <p class="card-subtitle">Formación de excelencia y liderazgo en una de las instituciones más prestigiosas del país.</p>
+          
+          <div class="pucp-highlight">
+            <div class="pucp-shield">PUCP</div>
+            <div class="pucp-details">
+              <h4>Pontificia Universidad Católica del Perú</h4>
+              <p>Facultad de Ciencias e Ingeniería • San Miguel, Lima, Perú</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2: Carrera en Curso -->
+        <article class="bento-card card-span-5" id="card-profesion">
+          <div class="card-header-bar">
+            <div class="card-icon-badge bg-red" style="color:#fff">💻</div>
+            <span class="card-badge-pill">Especialidad</span>
+          </div>
+          <h3 class="card-title">Ingeniería Informática</h3>
+          <p class="card-subtitle">Desarrollo de software, ciencias de la computación, bases de datos y arquitectura de sistemas.</p>
+          
+          <div class="terminal-box">
+            <div class="terminal-header">
+              <span class="t-dot t-red"></span>
+              <span class="t-dot t-yellow"></span>
+              <span class="t-dot t-green"></span>
+              <span class="t-title">german@pucp:~/dev</span>
+            </div>
+            <div class="terminal-code">
+              <p><span class="kw">const</span> student = {</p>
+              <p>&nbsp;&nbsp;name: <span class="str">'Germán Robladillo'</span>,</p>
+              <p>&nbsp;&nbsp;major: <span class="str">'Ingeniería Informática'</span>,</p>
+              <p>&nbsp;&nbsp;focus: [<span class="str">'Software'</span>, <span class="str">'Algoritmos'</span>, <span class="str">'UI 3D'</span>]</p>
+              <p>};</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3: Hobby Guitarra (Interactive Synth) -->
+        <article class="bento-card card-span-6" id="card-guitarra">
+          <div class="card-header-bar">
+            <div class="card-icon-badge bg-orange" style="color:#fff">🎸</div>
+            <span class="card-badge-pill">Música & Hobby</span>
+          </div>
+          <h3 class="card-title">Tocar la Guitarra</h3>
+          <p class="card-subtitle">La música inspira el pensamiento creativo. Haz clic o desliza en las cuerdas y botones de acordes para escuchar.</p>
+          
+          <div class="guitar-box">
+            <div class="guitar-strings" id="guitar-strings">
+              <div class="g-string-row" data-note="E4" title="Cuerda 1 (Mi agudo)">
+                <span class="g-string-label">e (1)</span>
+                <div class="g-string-wire"></div>
+              </div>
+              <div class="g-string-row" data-note="B3" title="Cuerda 2 (Si)">
+                <span class="g-string-label">B (2)</span>
+                <div class="g-string-wire"></div>
+              </div>
+              <div class="g-string-row" data-note="G3" title="Cuerda 3 (Sol)">
+                <span class="g-string-label">G (3)</span>
+                <div class="g-string-wire"></div>
+              </div>
+              <div class="g-string-row" data-note="D3" title="Cuerda 4 (Re)">
+                <span class="g-string-label">D (4)</span>
+                <div class="g-string-wire"></div>
+              </div>
+              <div class="g-string-row" data-note="A2" title="Cuerda 5 (La)">
+                <span class="g-string-label">A (5)</span>
+                <div class="g-string-wire"></div>
+              </div>
+              <div class="g-string-row" data-note="E2" title="Cuerda 6 (Mi grave)">
+                <span class="g-string-label">E (6)</span>
+                <div class="g-string-wire"></div>
+              </div>
+            </div>
+
+            <div class="chord-buttons">
+              <button class="btn-chord" data-chord="C">Acorde C</button>
+              <button class="btn-chord" data-chord="G">Acorde G</button>
+              <button class="btn-chord" data-chord="Am">Acorde Am</button>
+              <button class="btn-chord" data-chord="F">Acorde F</button>
+              <button class="btn-chord" data-chord="Em">Acorde Em</button>
+              <button class="btn-chord" data-chord="D">Acorde D</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 4: Hobby Fútbol (Interactive Minigame) -->
+        <article class="bento-card card-span-6" id="card-futbol">
+          <div class="card-header-bar">
+            <div class="card-icon-badge bg-yellow" style="color:#111">⚽</div>
+            <span class="card-badge-pill">Deporte & Equipo</span>
+          </div>
+          <h3 class="card-title">Jugar Fútbol</h3>
+          <p class="card-subtitle">Estrategia, dinamismo y trabajo en equipo dentro y fuera de la cancha. ¡Patea el balón al arco!</p>
+          
+          <div class="soccer-arena">
+            <div class="soccer-pitch-markings"></div>
+            <div class="soccer-goal-net" id="soccer-goal-net"></div>
+            <div class="soccer-ball" id="soccer-ball" role="button" aria-label="Patear balón de fútbol" title="¡Haz clic para patear!">
+              ⚽
+            </div>
+            <div class="soccer-status">
+              <span id="soccer-msg">¡Haz clic en la pelota para patear!</span>
+              <span>Goles: <strong id="soccer-score" style="font-size:1.1rem; color:#fff">0</strong></span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION: ISOMETRIC 3D LAB / PLAYGROUND -->
+    <section class="section" id="lab">
+      <div class="section-header">
+        <span class="section-tag">Sandbox Creativo</span>
+        <h2 class="section-title">Laboratorio de Bloques Isométricos</h2>
+        <p class="section-desc">Interactúa, apila, cambia colores y anima las piezas geométricas 3D en tiempo real.</p>
+      </div>
+
+      <div class="lab-container">
+        <div class="lab-controls">
+          <div class="control-group">
+            <span class="control-label">Controles de Escena:</span>
+            <button id="btn-add-block" class="btn-pill-action">➕ Agregar Bloque</button>
+            <button id="btn-random-colors" class="btn-pill-action">🎨 Colores Aleatorios</button>
+            <button id="btn-bounce-blocks" class="btn-pill-action">⚡ Rebotar Bloques</button>
+          </div>
+          <button id="btn-reset-lab" class="btn-pill-action" style="background:var(--red); color:#fff">🔄 Reiniciar</button>
+        </div>
+
+        <div class="iso-sandbox" id="iso-sandbox">
+          <div class="sandbox-block tall" style="background:#1E5FC4" title="Bloque Azul">▲</div>
+          <div class="sandbox-block" style="background:#E23B2E" title="Bloque Rojo">■</div>
+          <div class="sandbox-block arch" style="background:#F2941E" title="Arco Naranja">●</div>
+          <div class="sandbox-block tall" style="background:#F5B92E" title="Bloque Amarillo">✦</div>
+          <div class="sandbox-block" style="background:#1E5FC4" title="Bloque Azul">★</div>
+          <div class="sandbox-block" style="background:#F2941E" title="Bloque Naranja">◆</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION: HABILIDADES & TECNOLOGÍAS -->
+    <section class="section" id="habilidades">
+      <div class="section-header">
+        <span class="section-tag">Stack & Competencias</span>
+        <h2 class="section-title">Habilidades Técnicas</h2>
+        <p class="section-desc">Herramientas y tecnologías aplicadas en ingeniería de software y computación.</p>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-pill">
+          <span class="skill-icon">⚡</span>
+          <span>Algoritmos & Estructuras</span>
+        </div>
+        <div class="skill-pill">
+          <span class="skill-icon">🌐</span>
+          <span>Desarrollo Web (HTML5/CSS/JS)</span>
+        </div>
+        <div class="skill-pill">
+          <span class="skill-icon">🐍</span>
+          <span>Python & Data Science</span>
+        </div>
+        <div class="skill-pill">
+          <span class="skill-icon">☕</span>
+          <span>Java / POO</span>
+        </div>
+        <div class="skill-pill">
+          <span class="skill-icon">⚙️</span>
+          <span>C / C++ & Sistemas</span>
+        </div>
+        <div class="skill-pill">
+          <span class="skill-icon">🗄️</span>
+          <span>Bases de Datos & SQL</span>
+        </div>
+        <div class="skill-pill">
+          <span class="skill-icon">🐙</span>
+          <span>Git & GitHub Workflows</span>
+        </div>
+        <div class="skill-pill">
+          <span class="skill-icon">🎨</span>
+          <span>UI/UX & 3D Web Design</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION: CONTACTO & DIGITAL CARD -->
+    <section class="section" id="contacto">
+      <div class="section-header">
+        <span class="section-tag">Conectemos</span>
+        <h2 class="section-title">Contacto & Redes</h2>
+        <p class="section-desc">¿Tienes un proyecto, idea o deseas conversar? ¡Ponte en contacto!</p>
+      </div>
+
+      <div class="contact-wrapper">
+        <!-- Digital Member Pass -->
+        <div class="digital-card" id="digital-card">
+          <div class="card-top-row">
+            <div class="card-chip"></div>
+            <span class="card-org">PUCP • INFORMÁTICA</span>
+          </div>
+          <h3 class="card-user-name">Germán Leonel Robladillo Pacheco</h3>
+          <p class="card-user-title">Ingeniería Informática • Estudiante</p>
+          
+          <div class="card-social-strip">
+            <a href="https://instagram.com/grab25" target="_blank" rel="noopener noreferrer" class="card-ig-link">
+              <span>📸 Instagram:</span>
+              <strong style="color:var(--yellow)">@grab25</strong>
+            </a>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+          </div>
+        </div>
+
+        <!-- Action Links -->
+        <div class="contact-info-panel">
+          <a href="https://instagram.com/grab25" target="_blank" rel="noopener noreferrer" class="contact-tile">
+            <div class="contact-tile-icon" style="background:#F2941E; color:#fff">📸</div>
+            <div class="contact-tile-text">
+              <h4>Instagram Oficial</h4>
+              <p>Seguir y enviar mensaje a @grab25</p>
+            </div>
+          </a>
+
+          <a href="#" data-copy="a20251627@pucp.edu.pe" class="contact-tile" title="Copiar correo PUCP">
+            <div class="contact-tile-icon" style="background:#1E5FC4; color:#fff">✉️</div>
+            <div class="contact-tile-text">
+              <h4>Correo PUCP</h4>
+              <p>a20251627@pucp.edu.pe (Haz clic para copiar)</p>
+            </div>
+          </a>
+
+          <a href="#" data-copy="https://germancs25.github.io/GermanPage/" class="contact-tile" title="Copiar enlace de esta página">
+            <div class="contact-tile-icon" style="background:#10B981; color:#fff">🔗</div>
+            <div class="contact-tile-text">
+              <h4>Compartir Landing</h4>
+              <p>Copiar enlace al portafolio</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-blocks">
+        <div class="f-block bg-blue"></div>
+        <div class="f-block bg-red"></div>
+        <div class="f-block bg-orange"></div>
+        <div class="f-block bg-yellow"></div>
+      </div>
+      <p class="footer-copy">
+        &copy; <span id="current-year">2026</span> <strong>Germán Leonel Robladillo Pacheco</strong>. Todos los derechos reservados.
+      </p>
+      <p class="footer-tech-stack">
+        Construido con Vanilla HTML5 • CSS3 Moderno • JavaScript Nativo (Web Audio API)
+      </p>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite">¡Copiado al portapapeles!</div>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
